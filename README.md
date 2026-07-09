@@ -2,10 +2,10 @@
 
 **Internship / Academic Mini Project — VLSI / Digital Design**
 
-> Name: `<Your Name>`
-> Registration No.: `<Your Reg. No.>`
+> Name: `K. Akhilesh Raju`
+> Registration No.: `111523104071`
 > Domain: `Digital VLSI Design / RTL Design`
-> Email: `<your.email@example.com>`
+> Email: `akhil25chinnu@gmail.com`
 
 ---
 
